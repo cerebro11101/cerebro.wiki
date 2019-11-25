@@ -10,3 +10,11 @@ Agradecimientos Especiales
 Por su gran apoyo para lograr concretar este proyecto
 
 ![Robogeek](https://i.ibb.co/P5bYVMB/ROBOGEEK.jpg)
+![UASLP](https://i.ibb.co/pLDf0BR/UASLP.jpg)
+
+
+**Autores:**
+
+_Aarón Miranda Victorino_
+
+_Jesús Alejandro Rodríguez Pérez_
