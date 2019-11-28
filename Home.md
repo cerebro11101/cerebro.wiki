@@ -18,3 +18,7 @@ Por su gran apoyo para lograr concretar este proyecto
 _Aarón Miranda Victorino_
 
 _Jesús Alejandro Rodríguez Pérez_
+
+**Materia**
+
+_Tecnología Informática_
