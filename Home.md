@@ -22,3 +22,7 @@ _Jesús Alejandro Rodríguez Pérez_
 **Materia**
 
 _Tecnología Informática_
+
+**Área**
+
+_Computación e Informática_
